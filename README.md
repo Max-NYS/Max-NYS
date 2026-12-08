@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Max 👋
 
-<!--
-**Max-NYS/Max-NYS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an MSc student in Information Systems at Åbo Akademi University, based in Turku, Finland. I'm interested in how data and technology can support better business decisions.
 
-Here are some ideas to get you started:
+## What I work with
+- **Python:** pandas, data cleaning, analysis and visualization
+- **SQL:** querying, joins, aggregations
+- **Tableau:** dashboards and data visualization
+- **AI-assisted development:** Claude Code, Lovable, Cursor
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Studying data management, programming for analytics and business analytics
+- Building projects that combine data, programming and business problem-solving
+- Looking for an internship or junior role in data and business technology
+
+## Get in touch
+- 📧 makkenystrom@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/max-nyström/)
